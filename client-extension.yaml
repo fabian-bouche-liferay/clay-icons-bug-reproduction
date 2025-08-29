@@ -1,0 +1,8 @@
+assemble:
+    - from: build/static
+      into: static
+sample-cx-js-import-maps-entry:
+    bareSpecifier: sampleCX
+    name: Sample CX JS Import Maps Entry
+    type: jsImportMapsEntry
+    url: assets/index-*.js

@@ -1,0 +1,33 @@
+{
+  "name": "sample-cx",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "@clayui/button": "^3.143.2",
+    "@clayui/core": "^3.143.2",
+    "@clayui/css": "^3.144.0",
+    "@clayui/icon": "^3.143.2",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "vite": "^6.1.1"
+  }
+}
